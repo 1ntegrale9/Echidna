@@ -1,4 +1,4 @@
-# Echidna 
-> Hesiod's Echidna was half beautiful maiden and half fearsome snake.
+# Echidna
+> ヘーシオドスのエキドナは、半分は美しい乙女、半分は恐ろしい蛇として描かれています。
 
-Echidna is BOT and CLI framework for handling multiple services in python.
+Echidna は、複数サービスを扱うための Python 製 Bot / CLI フレームワークです。
